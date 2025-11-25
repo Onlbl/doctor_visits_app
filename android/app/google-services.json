@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "25141194238",
+    "project_id": "doctor-visits-app-e5871",
+    "storage_bucket": "doctor-visits-app-e5871.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:25141194238:android:0ef9891911ad68d3c8e4af",
+        "android_client_info": {
+          "package_name": "com.example.doctor_visits_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBtsby82jvYdg7IkFeraqY4_qZsD2xm9no"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

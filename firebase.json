@@ -1,0 +1,39 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "doctor-visits-app-e5871",
+          "appId": "1:25141194238:android:0ef9891911ad68d3c8e4af",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "doctor-visits-app-e5871",
+          "configurations": {
+            "android": "1:25141194238:android:0ef9891911ad68d3c8e4af",
+            "ios": "1:25141194238:ios:d413bf81008cb21ec8e4af",
+            "macos": "1:25141194238:ios:d413bf81008cb21ec8e4af",
+            "web": "1:25141194238:web:780b6dce23f3d67ac8e4af",
+            "windows": "1:25141194238:web:b09d8d27fb415e3ac8e4af"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}
