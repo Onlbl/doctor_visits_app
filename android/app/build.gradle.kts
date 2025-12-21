@@ -40,8 +40,26 @@ android {
             signingConfig = signingConfigs.getByName("debug")
         }
     }
+
+    packagingOptions {
+        exclude("META-INF/proguard/androidx-*.pro")
+    }
+
+    lint {
+        disable.add("MissingDimensionActivityCreator")
+    }
 }
 
 flutter {
     source = "../.."
+}
+
+dependencies {
+    // Firebase dependencies with explicit versions
+    implementation("com.google.firebase:firebase-core:21.1.1")
+    implementation("com.google.firebase:firebase-auth:22.3.1")
+    implementation("com.google.firebase:firebase-firestore:24.11.1")
+    
+    // Google Play Services
+    implementation("com.google.android.gms:play-services-base:18.3.0")
 }

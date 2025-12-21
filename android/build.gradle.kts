@@ -3,6 +3,15 @@ allprojects {
         google()
         mavenCentral()
     }
+    
+    // Workaround for cloud_firestore Gradle issue with Gradle 8.11+
+    configurations.all {
+        resolutionStrategy {
+            force("com.google.guava:guava:32.1.3-android")
+            force("com.google.code.findbugs:jsr305:3.0.2")
+            force("com.google.errorprone:error_prone_annotations:2.23.0")
+        }
+    }
 }
 
 val newBuildDir: Directory =
@@ -22,7 +31,4 @@ subprojects {
 tasks.register<Delete>("clean") {
     delete(rootProject.layout.buildDirectory)
 }
-
-// Вставте це в кінець файлу android/build.gradle.kts
-
 
